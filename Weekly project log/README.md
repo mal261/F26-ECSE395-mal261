@@ -19,3 +19,4 @@ minutes for each group meeting are located in the "Group Minutes" folder. Group 
 | Week 11 | Finishing MVP, began conducting Validation Tests |
 | Week 12 | Finishing Validation Tests, began data analysis |
 | Week 13 | Starting final report, holding stakeholder meeting |
+| Week 14 | Finish final report, start final presentation |
